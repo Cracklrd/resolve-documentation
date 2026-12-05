@@ -1,6 +1,7 @@
 # Demonstration guide
 
-Live application: https://resolve-itsm.vercel.app/dashboard  
+Live application: https://resolve-itsm.vercel.app/dashboard
+
 Presentation: https://resolve-presentation.vercel.app
 
 Use synthetic information throughout. The following walkthrough takes about five minutes.
